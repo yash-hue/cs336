@@ -20,10 +20,15 @@ That writes `var/traces/lecture_01.json`. Other traces in this repo: `lecture_02
 
 ## View the trace
 
+From a fresh clone (Node.js and npm are required for the viewer):
+
 ```sh
-git clone https://github.com/percyliang/edtrace
-npm run --prefix=edtrace/frontend dev
+uv sync
+uv run python execute.py -m lecture_01
+./scripts/view.sh
 ```
+
+`scripts/view.sh` clones [edtrace](https://github.com/percyliang/edtrace) into `edtrace/` when that checkout is missing, installs the frontend dependencies, and runs `npm run --prefix=edtrace/frontend dev`. The `edtrace/` directory is gitignored.
 
 Open http://localhost:5173?trace=var/traces/lecture_01.json
 
