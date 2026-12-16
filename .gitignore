@@ -1,0 +1,10 @@
+__pycache__
+edtrace
+last-year
+node_modules
+.venv
+var
+
+.claude
+notes.otl
+rc
